@@ -3,6 +3,7 @@
 * 에플리케이션 구현시 공통 부분은 미리 만들어진 체계를 이용, 특화된 부분은 직접 구현하여 생산성 향상
 * 장점 : 높은 퀄리티로 프로젝트 유지 가능
 * 단점 : 프레임워크 도입 초기에는 학습시간이 필요하므로 오히려 생산성이 저해될 수 있음
+* 예시 : Spring Framework
 
 
 ## 디자인 패턴
@@ -12,8 +13,14 @@
 
 ## MVC Pattern
 
-* 사용자와 상호작용하는 소프트웨어를 Model, View, Controller의 세가지 요소로 분리시킴으로써, 불필요 코드의 중복을 피하고 코드 재활용성을 높이고자 함
-- Model
-- View
-- Controller
+* 사용자와 상호작용하는 소프트웨어를 Model, View, Controller의 세가지 요소로 분리하여, 불필요 코드의 중복을 피하고 코드 재활용성을 높이고자 함
+* 결합도(Coupling)를 줄이고 유지보수성(Maintenance)을 높이는 것을 목표
+- Model : 데이터(주로 데이터베이스)를 담당. 코드 관리의 편의성 향상, 데이터베이스 교체 용이
+- View : 화면상에 출력되는 내용을 담당. html/css/javascript와 같은 코드를 관리
+- Controller : 사용자의 입력 및 흐름제어를 담당. 
+사용자 입력을 받아 해당하는 Model을 선택해 입력을 처리하고, 결과에 따라 View를 선택하여 Model과 View를 연결
 
+
+출처: http://coding-dragon.tistory.com/4 [블로깅로깅 디깅디깅]
+
+![MVC Pattern](http://cfile4.uf.tistory.com/image/27084F4D5708A4BE122150)
