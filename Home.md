@@ -23,6 +23,23 @@
 ![MVC Pattern](http://cfile4.uf.tistory.com/image/27084F4D5708A4BE122150)
 
 
+## MVC vs MVP Pattern
+
+* the key differences between the patterns:
+
+MVP Pattern
+
+    View is more loosely coupled to the model. The presenter is responsible for binding the model to the view.
+    Easier to unit test because interaction with the view is through an interface
+    Usually view to presenter map one to one. Complex views may have multi presenters.
+
+MVC Pattern
+
+    Controller are based on behaviors and can be shared across views
+    Can be responsible for determining which view to display
+
+
+
 ## 기타 참고사이트
 
 * [번역] Android에서는 MVC보다 MVP 쪽이 좋을지도 몰라 http://pluu.github.io/blog/android/2016/04/06/android-mvc-mvp/
