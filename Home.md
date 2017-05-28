@@ -26,6 +26,17 @@
 
 ## MVC vs MVP Pattern
 
+* MVC 패턴은 View와 Model간의 의존성을 완벽히 분리할 수 없고, 패턴의 모호함 때문에 해석이 제각각 달라지며 여러가지 변형이 생김
+* 이의 대안으로 MVP(Model, View Interface, Presenter) 패턴에서는 View와 Model의 완벽한 분리가 이루어짐
+
+- Model : 데이터와 상태를 유지하며 데이터 처리 로직을 포함
+- View : View Interface의 Display 멤버(Properties, Display Methods)를 구현하여 실제적인 UI 요소를 표현
+- View Interface : Presenter에서 Concrete View를 직접 참조하지 않고 View Interface를 참조함으로써  View의 실제 UI요소가 어떻게 구현되는지 몰라도 데이처를 올바르게 표현 가능
+- Presenter : View와 Model간의 상호작용을 담당. Model의 데이터를 View Interface를 통해 Concrete View에 출력(바인딩)해주고 사용자의 이벤트를 View에서 구동하여(실제적인 이벤트 핸들러 구현)Model의 데이터를 갱신하는 역할 수행
+
+![MVP Pattern](http://cfile24.uf.tistory.com/image/24024C4F516DF8A712D8AE)
+
+
 * the key differences between the patterns:
 
 MVP Pattern
