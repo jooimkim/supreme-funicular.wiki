@@ -13,7 +13,7 @@
 ## MVC Pattern
 
 * 사용자와 상호작용하는 소프트웨어를 Model, View, Controller의 세가지 요소로 분리시킴으로써, 불필요 코드의 중복을 피하고 코드 재활용성을 높이고자 함
-** Model
-** View
-** Controller
+- Model
+- View
+- Controller
 
