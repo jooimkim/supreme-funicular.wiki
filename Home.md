@@ -21,3 +21,9 @@
 사용자 입력을 받아 해당하는 Model을 선택해 입력을 처리하고, 결과에 따라 View를 선택하여 Model과 View를 연결
 
 ![MVC Pattern](http://cfile4.uf.tistory.com/image/27084F4D5708A4BE122150)
+
+
+## 기타 참고사이트
+
+* [번역] Android에서는 MVC보다 MVP 쪽이 좋을지도 몰라 http://pluu.github.io/blog/android/2016/04/06/android-mvc-mvp/
+* MVC패턴(Model, View, Control) http://lefigaro.tistory.com/39
