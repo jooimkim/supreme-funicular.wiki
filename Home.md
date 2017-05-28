@@ -20,6 +20,7 @@
 - Controller : 사용자의 입력 및 흐름제어를 담당. 
 사용자 입력을 받아 해당하는 Model을 선택해 입력을 처리하고, 결과에 따라 View를 선택하여 Model과 View를 연결
 
+![MVC Pattern](http://cfile27.uf.tistory.com/image/01351240516DF267214054)
 ![MVC Pattern](http://cfile4.uf.tistory.com/image/27084F4D5708A4BE122150)
 
 
